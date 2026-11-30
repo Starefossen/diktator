@@ -36,12 +36,13 @@ export const metadata: Metadata = {
   referrer: "strict-origin-when-cross-origin",
   icons: {
     icon: [
+      { url: "/favicon-32.png", sizes: "32x32", type: "image/png" },
       { url: "/favicon.svg", type: "image/svg+xml" },
-      { url: "/icon-192x192.svg", sizes: "192x192", type: "image/svg+xml" },
-      { url: "/icon-512x512.svg", sizes: "512x512", type: "image/svg+xml" },
+      { url: "/icon-192.png", sizes: "192x192", type: "image/png" },
+      { url: "/icon-512.png", sizes: "512x512", type: "image/png" },
     ],
     apple: [
-      { url: "/apple-touch-icon.svg", sizes: "180x180", type: "image/svg+xml" },
+      { url: "/apple-touch-icon.png", sizes: "180x180", type: "image/png" },
     ],
   },
   appleWebApp: {
@@ -65,7 +66,7 @@ export const metadata: Metadata = {
     description: "A fun spelling practice app for children",
     images: [
       {
-        url: "/icon-512x512.svg",
+        url: "/icon-512.png",
         width: 512,
         height: 512,
         alt: "Diktator Logo",
@@ -76,7 +77,7 @@ export const metadata: Metadata = {
     card: "summary",
     title: "Diktator - Spelling Practice for Kids",
     description: "A fun spelling practice app for children",
-    images: ["/icon-512x512.svg"],
+    images: ["/icon-512.png"],
   },
 };
 

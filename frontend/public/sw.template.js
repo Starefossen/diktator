@@ -11,9 +11,10 @@ const STATIC_CACHE_URLS = [
   "/profile/",
   "/manifest.json",
   "/favicon.svg",
-  "/icon-192x192.svg",
-  "/icon-512x512.svg",
-  "/apple-touch-icon.svg",
+  "/favicon-32.png",
+  "/icon-192.png",
+  "/icon-512.png",
+  "/apple-touch-icon.png",
 ];
 
 // Install service worker and cache static assets
@@ -139,8 +140,8 @@ self.addEventListener("push", (event) => {
   if (event.data) {
     const options = {
       body: event.data.text(),
-      icon: "/icon-192x192.svg",
-      badge: "/favicon.svg",
+      icon: "/icon-192.png",
+      badge: "/favicon-32.png",
       vibrate: [100, 50, 100],
       data: {
         dateOfArrival: Date.now(),
