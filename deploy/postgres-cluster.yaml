@@ -6,6 +6,9 @@ metadata:
   namespace: diktator
 spec:
   instances: 1
+  imageName: ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie
+  # The app keeps connections open; the default 180 s wait is 3 minutes of downtime per restart
+  smartShutdownTimeout: 15
 
   storage:
     size: 5Gi
